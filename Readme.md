@@ -108,9 +108,8 @@ This will launch the interactive dashboard in your browser.
 
 ## ✨ Author
 
-**Advait Joshi**  
-AI Engineer Intern @DRDO | Research Intern @IIT Kanpur, IIT Patna | Blockchain Developer Intern @Inspiring Wave | SVIT CSE(DS) '2027   
-[LinkedIn](https:/www.linkedin.com/in/advaitszone)
+**Sonu Kumar**     
+[LinkedIn](https://www.linkedin.com/in/sonu-kumar51/)
 
 ---
 
