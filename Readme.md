@@ -2,10 +2,6 @@
 
 A complete end-to-end data science project focused on understanding the patterns behind a song’s popularity using real-world audio and platform-level data — and building a predictive model to estimate Spotify stream counts.
 
----
-### Live Link: [https://song-analysis-data-science-project.streamlit.app/]
----
-
 ## 📁 Project Structure
 
 ```bash
